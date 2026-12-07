@@ -1,0 +1,13 @@
+{
+  "rewrites": [
+    { "source": "/api/ff-actuals", "destination": "/api/ff-actuals" },
+    { "source": "/api/ff-actuals/(.*)", "destination": "/api/ff-actuals" },
+    { "source": "/api/bls", "destination": "/api/bls" },
+    { "source": "/api/rss", "destination": "/api/rss" },
+    { "source": "/(.*)", "destination": "/api/rss" }
+  ],
+  "functions": {
+    "api/bls.js": { "maxDuration": 30 },
+    "api/ff-actuals.js": { "maxDuration": 30 }
+  }
+}
