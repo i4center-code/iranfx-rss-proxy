@@ -1,7 +1,7 @@
 {
   "name": "iranfx-rss-proxy",
   "version": "1.0.0",
-  "description": "Proxy with ghostfetch for Cloudflare bypass",
+  "description": "RSS + FF actuals proxy",
   "main": "api/rss.js",
   "scripts": {
     "start": "vercel dev"
