@@ -1,12 +1,16 @@
 {
   "name": "iranfx-rss-proxy",
   "version": "1.0.0",
-  "description": "A simple proxy to convert RSS to JSON for Vercel",
+  "description": "Proxy with ghostfetch for Cloudflare bypass",
   "main": "api/rss.js",
   "scripts": {
     "start": "vercel dev"
   },
+  "engines": {
+    "node": "22.x"
+  },
   "dependencies": {
+    "ghostfetch": "^0.1.2",
     "axios": "^1.6.8",
     "xml2js": "^0.6.2"
   }
